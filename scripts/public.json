@@ -1,0 +1,30 @@
+{
+  "name": "DIEVEKTER",
+  "name_size": 84,
+  "roles": ["SOFTWARE &amp; AI STUDIO", "SAAS PLATFORMS", "AI &amp; AUTOMATION", "SECURE BY DESIGN"],
+  "tag": "WE BUILD SOFTWARE THAT WORKS  ✦  SAAS · AI · AUTOMATION",
+  "user": "hello", "host": "dievekter", "path": "~/studio",
+  "lines": [
+    ["cmd", "whoami"],
+    ["out", "DieVekter  —  Software &amp; AI Studio"],
+    ["cmd", "cat studio.json"],
+    ["kv", ["we_build", "SaaS platforms · AI agents · workflow automation"]],
+    ["kv", ["flagship", "Restaurant SaaS platform"]],
+    ["kv", ["approach", "Security-first · test-driven · fully observable"]],
+    ["kv", ["platform", "Cloudflare · Supabase · Vercel · PostgreSQL"]],
+    ["kv", ["promise", "Lean infrastructure, zero wasted SaaS spend"]],
+    ["kv", ["web", "dievekter.com"]],
+    ["cmd", "./start-project --with dievekter"],
+    ["out2", "Let's build something great together → dievekter.com ✨"]
+  ],
+  "footer_left": ["BUILT BY", "DIEVEKTER"],
+  "footer_right": ["LET'S BUILD", "TOGETHER"],
+  "quote": "DIEVEKTER.COM  ✦  SOFTWARE · AI · AUTOMATION",
+  "headers": [
+    ["about", "WHO WE ARE", "🏢"],
+    ["build", "WHAT WE BUILD", "🧩"],
+    ["stack", "OUR STACK", "🛠️"],
+    ["engineer", "HOW WE ENGINEER", "🛡️"],
+    ["connect", "WORK WITH US", "🤝"]
+  ]
+}
